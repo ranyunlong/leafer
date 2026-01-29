@@ -1,12 +1,16 @@
 {
   "name": "@leafer/canvas-miniapp",
-  "version": "2.0.0",
+  "version": "2.0.1-beta.3",
   "description": "@leafer/canvas-miniapp",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",
   "main": "src/index.ts",
   "types": "types/index.d.ts",
-  "files": ["src","types","dist"],
+  "files": [
+    "src",
+    "types",
+    "dist"
+  ],
   "repository": {
     "type": "git",
     "url": "https://github.com/leaferjs/leafer.git"
@@ -18,13 +22,13 @@
     "leaferjs"
   ],
   "dependencies": {
-    "@leafer/canvas": "2.0.0",
-    "@leafer/data": "2.0.0",
-    "@leafer/event": "2.0.0",
-    "@leafer/platform": "2.0.0",
-    "@leafer/debug": "2.0.0"
+    "@leafer/canvas": "workspace:*",
+    "@leafer/data": "workspace:*",
+    "@leafer/event": "workspace:*",
+    "@leafer/platform": "workspace:*",
+    "@leafer/debug": "workspace:*"
   },
   "devDependencies": {
-     "@leafer/interface": "2.0.0"
+    "@leafer/interface": "workspace:*"
   }
 }
